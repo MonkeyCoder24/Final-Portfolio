@@ -22,7 +22,7 @@ const PAYMENT_LINKS = {
 };
 
 // Replace with the email address you actively monitor for client requests.
-const BUSINESS_EMAIL = "hello@Emmanuelwebs.com";
+const BUSINESS_EMAIL = "e.ansah.it@outlook.com";
 
 const EMAIL_SUBJECTS = {
   deposit: "Request Project Deposit Payment Link",
@@ -69,13 +69,13 @@ document.querySelectorAll("[data-payment]").forEach((button) => {
   button.setAttribute("aria-disabled", "true");
   button.addEventListener("click", (event) => {
     event.preventDefault();
-    window.alert("This payment link is not configured yet. Please contact Emanuel Webs.");
+    window.alert("This payment link is not configured yet. Please contact Emmanuel Webs.");
   });
 });
 
 // Helpful reminders while testing locally.
 ["deposit", "balance", "invoice"].forEach((type) => {
   if (!PAYMENT_LINKS[type]) {
-    console.info(`Emanuel Webs: ${type} payment link is not set; the button will open an email request.`);
+    console.info(`Emmanuel Webs: ${type} payment link is not set; the button will open an email request.`);
   }
 });
